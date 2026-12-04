@@ -1,15 +1,17 @@
 # NNineBot Android App
 
-Android WebView wrapper for **https://nninebot.netlify.app/**.
+Android WebView wrapper for https://nninebot.netlify.app/.
 
-## Build APK
+## Download the APK
 
-Every push to `main` starts GitHub Actions. Open **Actions → Build Android APK → nninebot-debug-apk** to download the APK.
+After a successful GitHub Actions run, open **Actions → Build Android APK** and download the `nninebot-debug-apk` artifact.
 
-You can also build locally:
+## Build locally
+
+Install JDK 17 and Gradle 8.9, then run:
 
 ```bash
-./gradlew assembleDebug
+gradle assembleDebug
 ```
 
-Output: `app/build/outputs/apk/debug/app-debug.apk`
+The debug APK is written to `app/build/outputs/apk/debug/app-debug.apk`.
